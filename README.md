@@ -115,7 +115,15 @@ Pick one.
 
 ## Install
 
-Clone the skill into your agent's skills folder:
+With the [skills CLI](https://skills.sh) (works with Claude Code, Codex, Cursor
+and other agents):
+
+```bash
+npx skills add ricotrevisan/bubble-migration-skill
+```
+
+Or clone the skill into your agent's skills folder (`git pull` in that folder
+updates it):
 
 ```bash
 # Claude Code, for all your projects
@@ -124,8 +132,6 @@ git clone https://github.com/ricotrevisan/bubble-migration-skill ~/.claude/skill
 # Codex and other agents that read ~/.agents/skills
 git clone https://github.com/ricotrevisan/bubble-migration-skill ~/.agents/skills/bubble-migration
 ```
-
-`git pull` in that folder updates it.
 
 ## Run
 
